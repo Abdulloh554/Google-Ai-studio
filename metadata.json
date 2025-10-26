@@ -1,0 +1,5 @@
+{
+  "name": "AI Interior Designer",
+  "description": "An interactive web design tool where users can upload a photo of their room. The system generates multiple interior design ideas for that specific room, with a before/after slider comparison.",
+  "requestFramePermissions": []
+}
